@@ -1,3 +1,6 @@
+# Tarea 2 - Control de presion en red de gas (XMLP010BC71F)
+# Autor: Harold Monterroza Diaz
+
 presion = 1.0  # Valor inicial para la simulación
 for lectura in range(10):
     if presion >= 6.0:
