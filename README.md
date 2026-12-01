@@ -26,3 +26,5 @@ Tutor: Luis Fernando Salas Nunez
 cd sistema_final
 python sistema_planta.py
 ```
+Repositorio integrado por el Lider: Harold Monterroza Diaz.
+
