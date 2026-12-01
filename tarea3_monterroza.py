@@ -4,7 +4,7 @@ Curso: Lenguajes Interpretados (202037696) - UNAD
 Escenario 2: Sensor MPU6050 (Giroscopio / Acelerómetro, protocolo I2C)
 
 Script de consulta segura sobre el mapa de registros corregido.
-Fuente: InvenSense (2013). MPU-6000 and MPU-6050 Register Map and Descriptions, Rev. 4.2.
+Fuente: InvenSense (2012). MPU-6000 and MPU-6050 Register Map and Descriptions, Rev. 4.0.
 """
 
 # ---------------------------------------------------------------
