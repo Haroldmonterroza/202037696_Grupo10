@@ -16,14 +16,13 @@ Tutor: Luis Fernando Salas Nunez
 ## Estructura
 
 - `tarea2_*.py` y `tarea3_*.py`: codigo original de cada integrante.
-- `sistema_final/`: codigo unificado bajo PEP 8 (4 espacios, snake_case,
-  lineas de maximo 79 caracteres).
-- `sistema_final/sistema_planta.py`: programa unico que integra los modulos.
+- `control_*.py` y `registros_*.py`: codigo unificado bajo PEP 8 (4 espacios,
+  snake_case, lineas de maximo 79 caracteres).
+- `sistema_planta.py`: programa unico que integra los modulos.
 
 ## Ejecucion
 
 ```
-cd sistema_final
 python sistema_planta.py
 ```
 Repositorio integrado por el Lider: Harold Monterroza Diaz.
